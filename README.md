@@ -53,16 +53,25 @@ Muhammad Abubakar Siddique
 
 **Built with Kotlin ❤️**
 
+
 ## App Screenshots
 
-### Main Screen
-![Music Player Screenshot 1](app/src/main/screenshots/musicplayer1.jfif)
-git add README.md
-### Music Library
-![Music Player Screenshot 2](app/src/main/screenshots/musicplayer2.jfif)
+### 1. Music Player Main Screen
+Displays the overall music player interface and local music library.
 
-### Search
-![Music Player Screenshot 3](app/src/main/screenshots/musicplayer3.jfif)
+![Music Player Main Screen](app/src/main/screenshots/musicplayer1.jfif)
 
-### Player Controls
-![Music Player Screenshot 4](app/src/main/screenshots/musicplayer4.jfif)
+### 2. Search Feature
+Search for your favourite songs easily using the built-in search feature.
+
+![Search Feature](app/src/main/screenshots/musicplayer2.jfif)
+
+### 3. Lock Screen Media Controls
+Control music playback directly from the phone's lock screen, even when the app is closed.
+
+![Lock Screen Media Controls](app/src/main/screenshots/musicplayer3.jfif)
+
+### 4. Quick Settings Media Controls
+Access music playback controls from the notification panel alongside Wi-Fi, Bluetooth, and other quick settings.
+
+![Quick Settings Media Controls](app/src/main/screenshots/musicplayer4.jfif)
