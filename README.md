@@ -52,3 +52,17 @@ Muhammad Abubakar Siddique
 ---
 
 **Built with Kotlin ❤️**
+
+## App Screenshots
+
+### Main Screen
+![Music Player Screenshot 1](app/src/main/screenshots/musicplayer1.jfif)
+git add README.md
+### Music Library
+![Music Player Screenshot 2](app/src/main/screenshots/musicplayer2.jfif)
+
+### Search
+![Music Player Screenshot 3](app/src/main/screenshots/musicplayer3.jfif)
+
+### Player Controls
+![Music Player Screenshot 4](app/src/main/screenshots/musicplayer4.jfif)
